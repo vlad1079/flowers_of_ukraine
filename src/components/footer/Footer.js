@@ -3,12 +3,15 @@ import maestro from '../../images/footer/maestro.jpg';
 import mastercard from '../../images/footer/mastercard.jpg';
 import visa_electron from '../../images/footer/visa_electron.jpg';
 import visa from '../../images/footer/visa.jpg';
+import FooterTop from './footerTop/FooterTop';
+import FooterBottom from './footerBottom/FooterBottom';
 
 const Footer = () => {
     return (
         <footer className="footer">
             <div className="footer_container">
-                <div className="footer_top">
+                <FooterTop/>
+                {/* <div className="footer_top">
                     <div className="footer_top_left">
                         <picture>
                             <img src={logoFooter} alt="logo" />
@@ -43,8 +46,9 @@ const Footer = () => {
                             <li><a href="">ЦВЕТЫ В ОФИС</a></li>
                         </ul>
                     </div>
-                </div>
-                <div className="footer_bottom">
+                </div> */}
+                <FooterBottom/>
+                {/* <div className="footer_bottom">
                     <span>Copyright © 2021. Все права защищены</span>
                     <div>
                         <h4>Способы оплаты:</h4>
@@ -61,7 +65,7 @@ const Footer = () => {
                             <img src={visa} alt="card" />
                         </picture>
                     </div>
-                </div>
+                </div> */}
             </div>
         </footer>
     );
