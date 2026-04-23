@@ -1,10 +1,3 @@
-import heart from '../../images/header/header_top/heart.svg';
-import lorry from '../../images/header/header_top/lorry.svg';
-import phone from '../../images/header/header_top/phone.svg';
-import log_in from '../../images/header/header_top/log_in.svg';
-// import Logo from './Logo';
-// import HeaderMenuBlock from './headerContentCenterMenu/HeaderMenuBlock';
-// import HeaderContentRight from './headerContentRight/HeaderContentRight';
 import HeaderContent from './headerContent/HeaderContent';
 import HeaderTop from './headerTop/HeaderTop';
 

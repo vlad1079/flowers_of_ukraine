@@ -1,10 +1,12 @@
 
+import getImage from '../../../../../utils/getImage';
+
 
 const MainStockTopArrow = (props) => {
-    const {arrow} = props;
+    const { arrow } = props;
     return (
         <picture>
-            <img src={"./images/main/stock/" + arrow.image} alt="arrow" />
+            <img src={getImage("main/stock/" + arrow.image)} alt="arrow" />
         </picture>
     );
 }

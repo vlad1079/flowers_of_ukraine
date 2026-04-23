@@ -1,3 +1,5 @@
+import getImage from '../../../utils/getImage';
+
 import ForumBlocks from "./ForumBlocks";
 
 
@@ -10,7 +12,7 @@ const MainForum = () => {
                     <a href="#/">
                         <span>Все новости</span>
                         <picture>
-                            <img src={"./images/main/forum/forum_arrow.svg"} alt="arrow" />
+                            <img src={getImage("main/forum/forum_arrow.svg")} alt="arrow" />
                         </picture>
                     </a>
                 </div>

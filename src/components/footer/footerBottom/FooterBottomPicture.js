@@ -1,10 +1,12 @@
 
+import getImage from '../../../utils/getImage';
+
 
 const FooterBottomPicture = (props) => {
-    const {card} = props;
+    const { card } = props;
     return (
         <picture>
-            <img src={"./images/footer/" + card.image} alt="card" />
+            <img src={getImage("footer/" + card.image)} alt="card" />
         </picture>
     );
 }

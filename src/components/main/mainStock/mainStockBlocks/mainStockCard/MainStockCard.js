@@ -1,22 +1,24 @@
 
+import getImage from '../../../../../utils/getImage';
+
 
 const MainStockCard = (props) => {
-    const {stock} = props;
+    const { stock } = props;
     return (
         <div className="main_stock_card">
             <div className="main_stock_card_top">
                 <span>{stock.stock}</span>
                 <picture>
-                    <img src={"./images/main/stock/" + stock.imgHealth} alt="health" />
+                    <img src={getImage("main/stock/" + stock.imgHealth)} alt="health" />
                 </picture>
             </div>
             <picture>
-                <img src={"./images/main/stock/" + stock.image} alt="all_for_you" />
+                <img src={getImage("main/stock/" + stock.image)} alt={stock.title} />
             </picture>
             <span>{stock.top}</span>
             <div className="main_stock_card_raiting">
                 <picture>
-                    <img src={"./images/main/stock/" + stock.imgRaiting} alt="raiting" />
+                    <img src={getImage("main/stock/" + stock.imgRaiting)} alt="raiting" />
                 </picture>
             </div>
             <div className="main_stock_card_med">
@@ -26,8 +28,8 @@ const MainStockCard = (props) => {
                     <span>{stock.newPrice}</span>
                 </div>
             </div>
-            <a href="">Заказать</a>
-            <a href="">Быстрый заказ</a>
+            <a href={stock.orderLink || "/"}>Заказать</a>
+            <a href={stock.quickOrderLink || "/"}>Быстрый заказ</a>
         </div>
     );
 }

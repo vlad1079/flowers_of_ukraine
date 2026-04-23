@@ -1,12 +1,11 @@
 
 
 const HeaderMenuItem = (props) => {
-    const {product} = props;
+    const { product } = props;
     return (
-            
-                <li>
-                    <a href="">{product.menuLink}</a>
-                </li>
+        <li>
+            <a href={product.href || "/"}>{product.menuLink}</a>
+        </li>
     );
 }
 

@@ -1,11 +1,13 @@
 
+import getImage from '../../../utils/getImage';
+
 
 const HeaderBasketLinks = (props) => {
-    const {link} = props;
+    const { link } = props;
     return (
         <div>
             <picture>
-                <img src={"./images/header/header_content/" + link.img} alt={link.alt} />
+                <img src={getImage("header/header_content/" + link.img)} alt={link.alt} />
             </picture>
         </div>
     );

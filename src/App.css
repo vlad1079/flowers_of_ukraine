@@ -516,7 +516,7 @@ main.main .main_container .main_stock .main_stock_top .main_stock_arrow {
   display: flex;
   -webkit-box-pack: end;
   -ms-flex-pack: end;
-  justify-content: end;
+  justify-content: flex-end;
   -webkit-column-gap: 1.6875rem;
   column-gap: 1.6875rem;
 }

@@ -1,11 +1,13 @@
 
+import getImage from '../../../utils/getImage';
+
 
 const HeaderSocialLinks = (props) => {
-    const {link} = props;
+    const { link } = props;
     return (
         <li>
-            <a href="">
-                <img src={"./images/header/header_content/" + link.socialLink} alt={link.alt} />
+            <a href={link.href || "/"}>
+                <img src={getImage("header/header_content/" + link.socialLink)} alt={link.alt} />
             </a>
         </li>
     );

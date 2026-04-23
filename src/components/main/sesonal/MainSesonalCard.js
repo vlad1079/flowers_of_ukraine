@@ -1,29 +1,31 @@
 
+import getImage from '../../../utils/getImage';
+
 
 const MainSesonalCard = (props) => {
-    const {seson} = props;
+    const { seson } = props;
     return (
         <div className="main_sesonal_card">
             <div className="main_sesonal_card_top">
                 <picture>
-                    <img src={"./images/main/stock/" + seson.health} alt="health" />
+                    <img src={getImage("main/stock/" + seson.health)} alt="health" />
                 </picture>
                 <picture>
-                    <img src={"./images/main/sesonal/" + seson.image} alt="basket_thumbelina" />
+                    <img src={getImage("main/sesonal/" + seson.image)} alt={seson.title} />
                 </picture>
             </div>
-            <span>top</span>
+            <span>{seson.top || "top"}</span>
             <div className="main_stock_card_raiting">
                 <picture>
-                    <img src={"./images/main/stock/" + seson.rait} alt="raiting" />
+                    <img src={getImage("main/stock/" + seson.rait)} alt="raiting" />
                 </picture>
             </div>
             <div className="main_sesonal_card_price">
-                <h3>Корзина Дюймовочка</h3>
-                <span>2020 грн</span>
+                <h3>{seson.title}</h3>
+                <span>{seson.price}</span>
             </div>
-            <a href="">Заказать</a>
-            <a href="">Быстрый заказ</a>
+            <a href={seson.orderLink || "/"}>Заказать</a>
+            <a href={seson.quickOrderLink || "/"}>Быстрый заказ</a>
         </div>
     );
 }

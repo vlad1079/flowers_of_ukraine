@@ -9,14 +9,11 @@ const FooterTopRight = () => {
     return (
         <ArrayFooterTopRight.Provider value={ArrFooterTop}>
             <div className="footer_top_right">
-                {ArrFooterTop.map((menuF) => {
-                    if (!menuF.four) {
-                        return <FooterTopOne key={menuF.id} menuF={menuF} />
-                    }
-                    else if (menuF.four) {
-                        return <FooterTopTwo key={menuF.id} menuF={menuF} />
-                    }
-                })}
+                {ArrFooterTop.map((menuF) => (
+                    menuF.four
+                        ? <FooterTopTwo key={menuF.id} menuF={menuF} />
+                        : <FooterTopOne key={menuF.id} menuF={menuF} />
+                ))}
             </div>
         </ArrayFooterTopRight.Provider>
     );

@@ -1,8 +1,3 @@
-import logoFooter from '../../images/footer/footer_logo.svg';
-import maestro from '../../images/footer/maestro.jpg';
-import mastercard from '../../images/footer/mastercard.jpg';
-import visa_electron from '../../images/footer/visa_electron.jpg';
-import visa from '../../images/footer/visa.jpg';
 import FooterTop from './footerTop/FooterTop';
 import FooterBottom from './footerBottom/FooterBottom';
 

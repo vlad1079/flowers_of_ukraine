@@ -1,12 +1,14 @@
 
+import getImage from '../../../utils/getImage';
+
 
 const HeaderTopMenu2 = (props) => {
-    const {top} = props;
+    const { top } = props;
     return (
         <li>
             <div>
                 <picture>
-                    <img src={"./images/header/header_top/" + top.image} alt="heart" />
+                    <img src={getImage("header/header_top/" + top.image)} alt="heart" />
                 </picture>
                 <span>{top.val1}</span>
             </div>
